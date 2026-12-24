@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Dark Mode",
+  "version": "2.0",
+  "description": "Intelligently converts light backgrounds to dark and dark text to light, while keeping already-dark sections untouched.",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Smart Dark Mode"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["darkmode.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
